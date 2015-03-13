@@ -1,5 +1,5 @@
 ## Libraries
-* [utilx](https://github.com/BadWolfGames/Custos/wiki/utilx)
+* [utilx](utilx)
 * [von](http://www.facepunch.com/showthread.php?t=1194008)
 
 ## Custos
