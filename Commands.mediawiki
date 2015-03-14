@@ -1,5 +1,5 @@
 === Information ===
-Most of the Console Commands can also be typed directly into the chat with one of the given [[Configuration#Chat Prefixes|Chat Prefixes]].
+Most of the Console Commands can also be typed directly into the chat with one of the given [[Configuration#Chat_Prefixes|Chat Prefixes]].
 
 == List of Commands ==
 * `cu_help <command>`
