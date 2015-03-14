@@ -3,17 +3,17 @@ These are Custos class server side functions.
 
 ## Group Functions
 * `Custos.CreateGroup([string]group id, [string]group name, [table]color object, [string]group parent, [tableg]group permissions, [integer]immunity)`
-    * Create a group in the group table, groups are automatically saved to the database when server shuts down.
+    * Creates a group, groups are automatically saved to the database when the server shuts down.
 * `Custos.CreateDefaultGroups()`
-    * Create the default groups in the group table.
+    * Adds the default groups.
 * `Custos.LoadGroups()`
-    * Load all the groups in the database to the group table.
+    * Loads all the groups from the database.
 * `Custos.UnloadGroups()`
-    * Saves all of the groups in the group table to the database then clears the group table.
+    * Saves all groups to the database then clears the group table.
 * `Custos.ReloadGroups()`
-    * Unloads all of groups then loads them again.
+    * Reloads all groups.
 * `Custos.SaveGroups()`
-    * Saves all of the groups in the groups table to the database.
+    * Saves every group to the database.
 * `Custos.CheckGroupPerm([string]group id, [string]permission)`
     * Checks if the specified group has access to a permission.
 * `Custos.AddGroupPerm([string]group id, [string]permission)`
@@ -27,32 +27,32 @@ These are Custos class server side functions.
 * `Custos.GetGroupDisplay([string]group id)`
     * Returns the specified group's display name.
 * `Custos.GetGroupParent([string]group id)`
-    * Gets the specified group's parent.
+    * Returns the specified group's parent group.
 * `Custos.GetGroupColor([string]group id)`
-    * Gets the specified group's color object.
+    * Returns the specified group's Color object.
 
 ## User Functions
 * `Custos.LoadUsers()`
-    * Load the users with a rank from the database into the user table.
+    * Loads all users from the database.
 * `Custos.SaveUsers()`
-    * Save the user's from the user table to the database.
-* `Custos.AddUser(player, group id)`
-    * Add the specified user to a user group.
+    * Saves all users to the database.
+* `Custos.AddUser(player, [string]group id)`
+    * Adds player to a user group.
 * `Custos.UnloadUsers()`
-    * Saves the users from the user table and then clears the user table.
+    * Saves all users to the database and unloads the user table.
 * `Custos.ReloadUsers()`
-    * Unloads all of users then loads them again.
+    * Reloads all users.
 
 ## Other Functions
 * `Custos.WriteLog([string]log prefix, [string]body)`
-    * Writes stuff to the log file.
+    * Writes to the log file.
 * `Custos.FindPlayer(string, player, [boolean]unrestricted)`
     * Finds and returns selected player's object from a player's partial name.
 * `Custos.AddConCommand([string]name, [callback], [string]permission, [string]help)`
-    * Create a console command restricted by a permission.
+    * Creates a console command restricted by a permission.
 * `Custos.AddChatCommand([string]name, [string]console command)`
-    * Create a chat command that runs a console command.
+    * Creates a chat command that runs a console command.
 * `Custos.RemoveChatCommand([string]chat command)`
     * Removes a chat command.
 * `Custos.Query(string.format([string]query, arguments))`
-    * Runs a SQL query that automatically escapes with string.format.
+    * Runs a safe SQL query.
