@@ -2,7 +2,7 @@
 These are Custos class server side functions.
 
 ## Group Functions
-* `Custos.CreateGroup(group id, group name, color object, group parent, group permissions, immunity)`
+* `Custos.CreateGroup([string]group id, [string]group name, [table]color object, [string]group parent, [tableg]group permissions, [integer]immunity)`
     * Create a group in the group table, groups are automatically saved to the database when server shuts down.
 * `Custos.CreateDefaultGroups()`
     * Create the default groups in the group table.
