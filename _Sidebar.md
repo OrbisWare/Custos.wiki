@@ -8,6 +8,9 @@
 * [von](http://www.facepunch.com/showthread.php?t=1194008)
 
 ## Hooks
+* [Server](Hooks-Server)
+* [Shared](Hooks-Shared)
+* [Client](Hooks-Client)
 
 ## Console Commands
 * [cu_help](cu_help)
@@ -18,3 +21,6 @@
 
 ## Other
 * [SQL Core](SQL Core)
+
+## Tutorials
+* [Creating Plugins](Tutorial-Plugins)
