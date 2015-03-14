@@ -1,20 +1,22 @@
+__NOTOC__
 == Custos ==
-* [Server](Custos-Server)
-* [Shared](Custos-Shared)
-* [Client](Custos-Client)
+* [[Custos:Server|Server]]
+* [[Custos:Shared|Shared]]
+* [[Custos:Client|Client]]
 
 == Libraries ==
-* [utilx](utilx)
-* [von](http://www.facepunch.com/showthread.php?t=1194008)
+* [[utilx]]
+* [http://www.facepunch.com/showthread.php?t=1194008 vON]
 
 == Hooks ==
-* [Server](Hooks-Server)
-* [Shared](Hooks-Shared)
-* [Client](Hooks-Client)
+* [[Hooks:Server|Server]]
+* [[Hooks:Shared|Shared]]
+* [[Hooks:Client|Client]]
 
 == Other ==
-* [SQL Core](SQL-Core)
-* [Commands](Commands)
+* [[SQL Core]]
+* [[Commands]]
 
 == Tutorials ==
-* [Creating Plugins](Tutorial:Plugins)
+* [[Tutorial:Get Started|Getting Started]]
+* [[Tutorial:Plugins|Creating Plugins]]
