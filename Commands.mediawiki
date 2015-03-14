@@ -15,16 +15,16 @@ Most of the Console Commands can also be typed directly into the chat with one o
 **Run server side Lua code.
 **Chat: <code>runlua</code>
 **Permission: cu_runlua
-**Plugin: core/sv_runlua
+**Plugin: <code>core/sv_runlua</code>
 <br>
 *<code> cu_ban <name/steamid> <time> <reason> </code>
 **Ban players that are bad.
 **Chat: <code>ban</code>
 **Permission: cu_ban
-**Plugin: core/sv_ban
+**Plugin: <code>core/sv_ban</code>
 <br>
 *<code> cu_unban <steamid> </code>
 **Unban players.
 **Chat: <code>unban</code>
 **Permission: cu_unban
-**Plugin: core/sv_ban
+**Plugin: <code>core/sv_ban</code>
