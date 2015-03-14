@@ -4,7 +4,7 @@ It also acts as the metatable for the base SQL Versions we have implemented.
 Currently we don't plan on adding support for different SQL Server software.
 
 = Current Support =
-There is currently two SQL Versions supported. These two SQL Versions are ''Hardcoded'' and we don't plan on changing this. SQL Versions can be switched in the [[Custos:GUI|User Interface]] while the server is running.
+There is currently two SQL Versions supported. These two SQL Versions are ''Hardcoded'' into the selecting and switching of them, and we don't plan on changing this. SQL Versions can be switched in the [[Custos:GUI|User Interface]] while the server is running.
 
 === Tested Software ===
 Here listed is the software we tested Custos on.
