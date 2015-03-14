@@ -21,6 +21,7 @@ __NOTOC__
 == Other ==
 * [[SQL Core]]
 * [[Commands]]
+* [[Configuration]]
 
 == Tutorials ==
 * [[Tutorial:Get Started|Getting Started]]
