@@ -1,3 +1,9 @@
 Welcome to the Custos wiki! Here you will find documentation on functions, hooks, and libraries as well as Console Commands included in Custos.
 
-Please see our page on how to [[Tutorial:Get Started|Get Started]] with using Custos as your administration addon for your Server and how to [[Tutorial:Plugins|Create Plugins]] for it.
+{|
+!Tutorials
+|-
+| [[Tutorial:Get Started|Get Started]]
+|-
+| [[Tutorial:Plugins|Create Plugins]]
+|}
