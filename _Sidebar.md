@@ -17,4 +17,4 @@
 * [Commands](Commands)
 
 ## Tutorials
-* [Creating Plugins](Tutorial-Plugins)
+* [Creating Plugins](Tutorial:Plugins)
