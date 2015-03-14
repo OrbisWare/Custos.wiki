@@ -28,7 +28,7 @@
 *Custos.Config.LogDateFormat = "%Y-%m-%d"
 ** The type of date format the log files will be saved in. The american system is %m-%d-%y
 ** Currently only %Y-%m-%d or %m-%d-%y any other format will prevent logs from deleting. Default: %Y-%m-%d 
-Custos.Config.OldLogs = 2592000
+*Custos.Config.OldLogs = 2592000
 ** Delete logs that are older than this many seconds because they're consider old. Default: 2592000 (30 days)
 
 == Chat Prefixes ==
