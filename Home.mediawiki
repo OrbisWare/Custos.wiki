@@ -1,6 +1,6 @@
 Welcome to the Custos wiki! Here you will find documentation on functions, hooks, and libraries as well as Console Commands included in Custos.
 
-=== General Information about the Code ===
+=== General Information About The Code ===
 We don't plan on optimizing the code until everything is working, mostly for our own good and the readability of the code. (Sorry benchmark and speed sympathizers!)
 
 === Known Issues ===
