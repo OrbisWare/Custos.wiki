@@ -1,7 +1,7 @@
 # Information
 These are Custos class server side functions.
 
-# Method
+# Group Functions
 * `Custos.CreateGroup(group id, group name, color object, group parent, group permissions, immunity)`
     * Create a group in the group table, groups are automatically saved to the database when server shuts down.
 * `Custos.CreateDefaultGroups()`
@@ -30,8 +30,8 @@ These are Custos class server side functions.
     * Gets the specified group's parent.
 * `Custos.GetGroupColor(group id)`
     * Gets the specified group's color object.
-* `Custos.WriteLog(log prefix, body)`
-    * Writes stuff to the log file.
+
+# User Functions
 * `Custos.LoadUsers()`
     * Load the users with a rank from the database into the user table.
 * `Custos.SaveUsers()`
@@ -42,6 +42,10 @@ These are Custos class server side functions.
     * Saves the users from the user table and then clears the user table.
 * `Custos.ReloadUsers()`
     * Unloads all of users then loads them again.
+
+# Other Functions
+* `Custos.WriteLog(log prefix, body)`
+    * Writes stuff to the log file.
 * `Custos.FindPlayer(string, player, unrestricted boolean)`
     * Finds and returns selected player's object from a player's partial name.
 * `Custos.AddConCommand(name, [callback], permission, help)`
