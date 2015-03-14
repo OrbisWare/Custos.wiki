@@ -4,7 +4,7 @@ Most of the Console Commands can also be typed directly into the chat with one o
 
 === Commands ===
 *<code> cu_help <command> </code>
-**Prints all the commands you have access too or help on the command given.
+**Prints all the commands you have access to or help on the command given.
 **Chat: <code>help</code>
 <br>
 *<code> cu_setgroup <player name> </code>
