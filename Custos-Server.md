@@ -54,3 +54,5 @@ These are Custos class server side functions.
     * Create a chat command that runs a console command.
 * `Custos.RemoveChatCommand(chat command)`
     * Removes a chat command.
+* `Custos.Query(string.format(query, arguments))`
+    * Runs a SQL query that automatically escapes with string.format.
