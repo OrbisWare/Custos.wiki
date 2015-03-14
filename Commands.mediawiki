@@ -6,23 +6,23 @@ Most of the Console Commands can also be typed directly into the chat with one o
 *<code> cu_help [command] </code>
 **Prints all the commands you have access too or help on the command given.
 **Chat: !help
-
+<br>
 *<code> cu_setgroup [player name] </code>
 **Set a user's group.
 **Permission: cu_setusergroup
-
+<br>
 *<code> cu_runlua [code] </code>
 **Run server side Lua code.
 **Chat: !runlua
 **Permission: cu_runlua
 **Plugin: core/sv_runlua
-
+<br>
 *<code> cu_ban [name/steamid] [time] [reason] </code>
 **Ban players that are bad.
 **Chat: !ban
 **Permission: cu_ban
 **Plugin: core/sv_ban
-
+<br>
 *<code> cu_unban [steamid] </code>
 **Unban players.
 **Chat: !unban
