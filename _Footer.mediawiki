@@ -1,0 +1,5 @@
+{| class="wikitable" align=center width=100%
+! colspan=32
+|- align=center
+| '''test
+|}
