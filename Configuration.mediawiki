@@ -27,9 +27,11 @@
 ** Log server events ex. connections, disconnections, and server shutdowns.
 *Custos.Config.LogDateFormat = "%Y-%m-%d"
 ** The type of date format the log files will be saved in. The american system is %m-%d-%y
-** Currently only %Y-%m-%d or %m-%d-%y any other format will prevent logs from deleting. Default: %Y-%m-%d 
+** Currently only %Y-%m-%d or %m-%d-%y any other format will prevent logs from deleting.
+** Default: %Y-%m-%d 
 *Custos.Config.OldLogs = 2592000
-** Delete logs that are older than this many seconds because they're consider old. Default: 2592000 (30 days)
+** Delete logs that are older than this many seconds because they're considered old.
+** Default: 2592000 (30 days)
 
 == Chat Prefixes ==
 * Custos.Config.ChatPrefixes = { "!", "/" }
