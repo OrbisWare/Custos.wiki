@@ -26,3 +26,4 @@ __NOTOC__
 == Tutorials ==
 * [[Tutorial:Get Started|Getting Started]]
 * [[Tutorial:Plugins|Creating Plugins]]
+* [[Console Commands]]
